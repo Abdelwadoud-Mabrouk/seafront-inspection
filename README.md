@@ -12,6 +12,13 @@ Dieses Projekt nutzt Deep Learning zur automatisierten Inspektion von Containern
 2. Daten in den `/data` Ordner kopieren.
 3. `main_ausarbeitung.ipynb` öffnen und ausführen.
 
+## Authors
+- Abdelwadoud Mabrouk
+- Mohamen Amine Grioui
+
+## TO-DOs
+- Aufgaben teilen! 14-01-2026
+
 ## 📂 Repository-Struktur
 ```text
 seafront-inspection/
@@ -41,9 +48,4 @@ seafront-inspection/
 ├── .gitignore                  # Filter für große Dateien
 └── README.md                   # Projektdokumentation
 
-## Authors
-- Abdelwadoud Mabrouk
-- Mohamen Amine Grioui
 
-## TO-DOs
-- Aufgaben teilen! 14-01-2026
