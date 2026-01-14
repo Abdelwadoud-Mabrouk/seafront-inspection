@@ -1,5 +1,12 @@
-data/
-weights/
+# Ignoriere die großen Dateninhalte, aber behalte die Ordnerstruktur
+data/*
+!data/**/.gitkeep
+
+# Ignoriere die schweren Modellgewichte
+weights/*
+!weights/.gitkeep
+
+# Ignoriere Logs und Cache
 runs/
-.ipynb_checkpoints/
 __pycache__/
+.ipynb_checkpoints/
