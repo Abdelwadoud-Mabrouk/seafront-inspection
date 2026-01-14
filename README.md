@@ -1,4 +1,4 @@
-# SeaFront Container Inspection Pipeline
+# 🚢 SeaFront Container Inspection Pipeline
 
 Dieses Projekt nutzt Deep Learning zur automatisierten Inspektion von Containern.
 
@@ -12,26 +12,34 @@ Dieses Projekt nutzt Deep Learning zur automatisierten Inspektion von Containern
 2. Daten in den `/data` Ordner kopieren.
 3. `main_ausarbeitung.ipynb` öffnen und ausführen.
 
-## Repository-Struktur
+## 📂 Repository-Struktur
+```text
 seafront-inspection/
-├── data/                   # (Lokal) Nicht im Git! Enthält Rohdaten
-│   ├── classification/     # Bilder sortiert nach 'container' / 'nocontainer'
-│   └── detection/          # YOLO-Struktur: images/ und labels/
+├── data/                       # [LOKAL] Rohdaten (via .gitignore ausgeschlossen)
+│   ├── classification/         # Daten für den Binär-Filter (ViT)
+│   │   ├── container/          # Bilder MIT Container
+│   │   └── nocontainer/        # Bilder OHNE Container
+│   └── detection/              # Daten für die Objekterkennung (YOLO)
+│       ├── images/             # Trainings- & Validierungsbilder
+│       └── labels/             # YOLO .txt Label-Dateien
 │
-├── weights/                # Speicherort für trainierte .pt Modelle
+├── weights/                    # Trainierte Modell-Gewichte (.pt Dateien)
+│   ├── vit_filter.pt           # Finales Klassifikations-Modell
+│   └── yolo_detector.pt        # Finales Detektions-Modell
 │
-├── src/                    # Modularer Quellcode (Python Skripte)
-│   ├── classification.py   # Training & Definition des ViT-Modells
-│   ├── detection.py        # YOLO-Training & Inferenz-Logik
-│   └── ocr_engine.py       # Extraktion von Text aus Bildausschnitten (Crops)
+├── src/                        # Modulare Python-Skripte (Logik)
+│   ├── __init__.py             # Ermöglicht Modul-Imports
+│   ├── classification.py       # ViT-Training & Logik (Person A)
+│   ├── detection.py            # YOLO-Training & Logik (Person B)
+│   └── ocr_engine.py           # OCR-Texterkennung (Person A)
 │
-├── notebooks/              # Jupyter Notebooks
-│   └── main_ausarbeitung.ipynb  # Das Hauptdokument (Theorie & Pipeline)
+├── notebooks/                  # Dokumentation & Ausarbeitung
+│   └── main_ausarbeitung.ipynb # Hauptdokument (Theorie & Ergebnisse)
 │
-├── data.yaml               # YOLO-Konfiguration (28 Klassen: Text, Sticker, etc.)
-├── requirements.txt        # Notwendige Bibliotheken (PyTorch, Ultralytics, etc.)
-├── .gitignore              # Verhindert Upload von großen Daten (data/, weights/)
-└── README.md               # Diese Anleitung
+├── data.yaml                   # YOLO-Konfiguration (28 Klassen)
+├── requirements.txt            # Python-Abhängigkeiten
+├── .gitignore                  # Filter für große Dateien
+└── README.md                   # Projektdokumentation
 
 ## Authors
 - Abdelwadoud Mabrouk
