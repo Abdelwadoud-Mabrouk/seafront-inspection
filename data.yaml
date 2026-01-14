@@ -1,0 +1,17 @@
+# data.yaml
+train: data/detection/images/train/ 
+val: data/detection/images/val/
+
+nc: 28
+names: ['text','1-1-1-2-1-3-explosives','1-4-explosives','1-5-explosives',
+        '1-6-explosives','2-1-a-flammable-gases','2-1-flammable-gases',
+        '2-2a-non-flammable-non-toxic-gases','2-2-non-flammable-non-toxic-gases',
+        '2-3-toxic-gases','3a-flammable-liquids','3-flammable-liquids',
+        '4-1-flammable-solids-selfreactive-substances-and-solid-desensitized-explosives',
+        '4-2-substances-liable-to-spontaneous-combustion',
+        '4-3a-substances-which-in-contact-with-water-emit-flammable-gases-4',
+        '4-3-substances-which-in-contact-with-water-emit-flammable-gases',
+        '5-1-oxidizing-substances','5-2a-organic-peroxides','5-2b-organic-peroxides',
+        '6-1-toxic-substances','6-2-infectious-substances','7a-radioactive-material',
+        '7b-radioactive-material','7d-radioactive-material','7-radioactive-material',
+        '8-corrosive-substances','9-miscellaneous-dangerous-substances-and-articles','container']
