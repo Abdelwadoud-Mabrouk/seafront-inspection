@@ -14,7 +14,7 @@ Dieses Projekt nutzt Deep Learning zur automatisierten Inspektion von Containern
 
 ## Authors
 - Abdelwadoud Mabrouk
-- Mohamen Amine Grioui
+- Mohamed Amine Grioui
 
 ## TO-DOs
 - Aufgaben teilen (Gemacht: 16-01-2026)
