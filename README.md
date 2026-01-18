@@ -17,7 +17,10 @@ Dieses Projekt nutzt Deep Learning zur automatisierten Inspektion von Containern
 - Mohamen Amine Grioui
 
 ## TO-DOs
-- Aufgaben teilen! 14-01-2026
+- Aufgaben teilen (Gemacht: 16-01-2026)
+- Aufgabe besprechen (18-01-2026)
+- etc 
+
 
 ## 📂 Repository-Struktur
 ```text
@@ -36,12 +39,13 @@ seafront-inspection/
 │
 ├── src/                        # Modulare Python-Skripte (Logik)
 │   ├── __init__.py             # Ermöglicht Modul-Imports
-│   ├── classification.py       # ViT-Training & Logik (Person A)
-│   ├── detection.py            # YOLO-Training & Logik (Person B)
-│   └── ocr_engine.py           # OCR-Texterkennung (Person A)
+│   ├── classification.py       # ViT-Training & Logik (Amine)
+│   ├── detection.py            # YOLO-Training & Logik (Abdelwadoud)
+│   ├── ocr_engine.py           # OCR-Texterkennung (Amine)
+│   └── pipeline.py             # OCR-Texterkennung (Abdelwadoud)
 │
 ├── notebooks/                  # Dokumentation & Ausarbeitung
-│   └── main_ausarbeitung.ipynb # Hauptdokument (Theorie & Ergebnisse)
+│   └── main_ausarbeitung.ipynb # Hauptdokument (Theorie & Ergebnisse (Gemeinsame))
 │
 ├── data.yaml                   # YOLO-Konfiguration (28 Klassen)
 ├── requirements.txt            # Python-Abhängigkeiten
