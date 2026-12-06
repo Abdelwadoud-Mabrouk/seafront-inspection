@@ -1,6 +1,8 @@
-# 🚢 SeaFront Container Inspection Pipeline
+# SeaFront — Finding Hazard Placards in Port Photos
 
-Dieses Projekt nutzt Deep Learning zur automatisierten Inspektion von Containern.
+Mohamed Amine Grioui and I designed a way to inspect shipping containers in port photos. My part was to plan how YOLO would find hazard placards and crop detected text regions for OCR.
+
+[Explore our project notebook](main_ausarbeitung.ipynb)
 
 ## Struktur
 - **Classification**: ViT filtert `container` vs `nocontainer`.
